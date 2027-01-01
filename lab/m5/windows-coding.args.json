@@ -1,0 +1,11 @@
+[
+  "--ignore-user-config",
+  "--sandbox", "workspace-write",
+  "-c", "windows.sandbox=\"unelevated\"",
+  "-c", "approval_policy=\"on-request\"",
+  "-c", "allow_login_shell=false",
+  "-c", "sandbox_workspace_write.network_access=false",
+  "-c", "sandbox_workspace_write.exclude_tmpdir_env_var=true",
+  "-c", "sandbox_workspace_write.exclude_slash_tmp=true",
+  "-c", "shell_environment_policy.ignore_default_excludes=false"
+]

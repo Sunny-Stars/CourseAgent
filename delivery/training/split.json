@@ -1,0 +1,18 @@
+{
+  "train": [
+    "web-round-1",
+    "web-round-2",
+    "fresh-01",
+    "fresh-02",
+    "fresh-03",
+    "ab-3756412097",
+    "ab-2117408650",
+    "ab-1706835358"
+  ],
+  "validation": [
+    "fresh-04",
+    "ab-2280908111",
+    "ab-4097212424"
+  ],
+  "protocol": "Use one evaluation unit per question. Both versions stay together. No parameters may be fitted on validation. Rank only search results seen at the time. Measure hits at 1 and 4 plus reciprocal rank at 4. Compare source URL labels separately from approximate answer-span matches. Never convert evidence hits to answer accuracy."
+}

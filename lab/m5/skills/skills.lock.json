@@ -1,0 +1,225 @@
+{
+  "version": 1,
+  "sources": {
+    "mattpocock/skills": {
+      "revision": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "stars": 356494,
+      "observed": "2026-12-24",
+      "license": "MIT",
+      "license_file": "licenses/mattpocock-skills.txt",
+      "license_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    "obra/superpowers": {
+      "revision": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "stars": 343054,
+      "observed": "2026-12-24",
+      "license": "MIT",
+      "license_file": "licenses/obra-superpowers.txt",
+      "license_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+    },
+    "vercel-labs/agent-browser": {
+      "revision": "335ab46ba904ae5f899f7024edbcd93d2464e705",
+      "stars": 56795,
+      "observed": "2026-12-25",
+      "license": "Apache-2.0",
+      "license_file": "licenses/vercel-labs-agent-browser.txt",
+      "license_sha256": "014bb31e83d5c2e76aea1cc6e82217346ab41362f32cb355ad0f5c10aa0aeaff"
+    },
+    "tavily-ai/skills": {
+      "revision": "7805c202e844e1542d54a2458dbcec8e08245eef",
+      "license_file": "licenses/skills.txt",
+      "license_sha256": "3a6f01d3dc3c51e09a15c9fd63fa965688c8b549bf2dce183116d9c5528c596e"
+    },
+    "langchain-ai/open_deep_research": {
+      "revision": "1b7d2e80db9faa586165c60e09096dbbfd483a64",
+      "license_file": "licenses/open_deep_research.txt",
+      "license_sha256": "3404cb66935968edefe1149c9bfcb44bd8532c437c01ac095ec53b6e195ce110"
+    },
+    "unclecode/crawl4ai": {
+      "revision": "ae5bf8403c68688cd2893b5890d32d4dda7cfb19",
+      "license_file": "licenses/crawl4ai.txt",
+      "license_sha256": "193fe32704bee15cd74f5153e569cdf830e26445e19798a55daee32da40758aa"
+    },
+    "microsoft/playwright": {
+      "revision": "e37c0154b5ba3016ff215a628dd05238c6c993e7",
+      "license_file": "licenses/playwright.txt",
+      "license_sha256": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb"
+    },
+    "local/course-notes": {
+      "revision": "86c3dd2a8e4effa30fd8ee5cd5e0cade6ee5436d",
+      "revision_type": "content-sha1",
+      "license_file": "licenses/course-notice.txt",
+      "license_sha256": "2fdbd8667d0804788cce413e446e69944bc41ce1cec2d31925d692455ceaf546"
+    },
+    "local/field-verification": {
+      "revision": "3ddd52870b3d54e29088755c9a515e8578b65d69",
+      "revision_type": "content-sha1",
+      "license_file": "licenses/course-notice.txt",
+      "license_sha256": "2fdbd8667d0804788cce413e446e69944bc41ce1cec2d31925d692455ceaf546"
+    }
+  },
+  "packages": {
+    "tdd": {
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/tdd",
+      "files": {
+        "mocking.md": {
+          "sha256": "3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef"
+        },
+        "SKILL.md": {
+          "sha256": "90e3459faf5c108c88f95fe72ed330a258cb6be45e85bf4b817213db3e6ec892",
+          "original_sha256": "b180fc844c93498d5b159496f6b6a8c70c91fcf758119b3a1d3137d67c3c55de"
+        },
+        "tests.md": {
+          "sha256": "859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a"
+        }
+      }
+    },
+    "systematic-debugging": {
+      "repo": "obra/superpowers",
+      "path": "skills/systematic-debugging",
+      "files": {
+        "condition-based-waiting.md": {
+          "sha256": "02c2ab2635865e5704339a5601779cf9e4ea4ffede1692400969c50914c61569",
+          "original_sha256": "e8318032f57e4c93727f426a4a54c7ece688b5e5303061f8bf987d0c926918bd"
+        },
+        "defense-in-depth.md": {
+          "sha256": "09859b8ddde6fc68802c82565308403f9e19dbd8014c9760be6160dcf25f6f41"
+        },
+        "root-cause-tracing.md": {
+          "sha256": "7712a31774397f568c0d3ed10ebd654a9eef5b52823acb12b9936cb693172a83",
+          "original_sha256": "75b933b6a8c40bdb2031b10f21654395b56ec6ab6bc7b018c18d3fe57aeb7fb8"
+        },
+        "SKILL.md": {
+          "sha256": "cfd68bd2c208c7a1987db86dfb2e995c67bdeef736650035a71d7ba5e28691af",
+          "original_sha256": "4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8"
+        }
+      }
+    },
+    "verification-before-completion": {
+      "repo": "obra/superpowers",
+      "path": "skills/verification-before-completion",
+      "files": {
+        "SKILL.md": {
+          "sha256": "ed0194b5c5ade66379d29590f59b40efd66cd7179d58dd13acc3282f1674fd92",
+          "original_sha256": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3"
+        }
+      }
+    },
+    "research": {
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/research",
+      "files": {
+        "retrieval.md": {
+          "sha256": "35d551b393327ac11b87fb1efbbc3854b43441defe60710495d8a61affddbcb1",
+          "origin": "local"
+        },
+        "SKILL.md": {
+          "sha256": "0ba75aec5aca2185d02d18c34aae02fa9daf20ce57897758487361cb631c86b1",
+          "original_sha256": "1f629e18ab899412683bc6a1c4efb4339999e27c2fdac328f26ee10a8c031d33"
+        },
+        "crosscheck.md": {
+          "origin": "local",
+          "sha256": "b0c49e8683b409c9486ed5d95ce2109caa90ad591141bb1169f3e0a8a74c9f1c"
+        }
+      }
+    },
+    "browser-evidence": {
+      "repo": "vercel-labs/agent-browser",
+      "path": "skills/agent-browser",
+      "adaptation": "Original read-only workflow adapted for CourseAgent. No upstream CLI or executable scripts.",
+      "files": {
+        "SKILL.md": {
+          "original_sha256": "5cd77d86dd53dfac68c20f43c52837db19a1847643e310b8d656b4390e15d876",
+          "origin": "local",
+          "sha256": "a46eef23b525fde3a67fb70ba628d2d357fe820fc70696701ac1acd1ed07a605"
+        },
+        "reading.md": {
+          "origin": "local",
+          "sha256": "59c8b2f8c1907286674194756a3bf5512e13e875bbb31e4190fa1e91871b5776"
+        }
+      }
+    },
+    "tavily-search": {
+      "repo": "tavily-ai/skills",
+      "path": "skills/core/tavily-search",
+      "adaptation": "Local guide adapted to available CourseAgent tools. Upstream scripts and external model calls are not enabled by this guide.",
+      "files": {
+        "SKILL.md": {
+          "origin": "local",
+          "original_sha256": "64cb873d4528c78fcf80a8196b94caf3442ad6d64df87d142ed7a3e94a45228f",
+          "sha256": "92d466ac65b71084ee09b32bf51d91f57778aa64bddf820a2b7172b639ece4a1"
+        }
+      }
+    },
+    "tavily-research": {
+      "repo": "tavily-ai/skills",
+      "path": "skills/tasks/tavily-research",
+      "adaptation": "Local guide adapted to available CourseAgent tools. Upstream scripts and external model calls are not enabled by this guide.",
+      "files": {
+        "SKILL.md": {
+          "origin": "local",
+          "original_sha256": "49517fe8f80b132475521626b228ef1992e295b1244c8e4efa541bca05fbc187",
+          "sha256": "99ba010411621140fc13f35d9826fa7ae236175b9cf32b8c78bcf7a98b618e12"
+        }
+      }
+    },
+    "open-deep-research": {
+      "repo": "langchain-ai/open_deep_research",
+      "path": "src/open_deep_research/prompts.py",
+      "adaptation": "Local guide adapted to available CourseAgent tools. Upstream scripts and external model calls are not enabled by this guide.",
+      "files": {
+        "SKILL.md": {
+          "origin": "local",
+          "original_sha256": "239774f8444860deab0ac0d86067002ef360068ad4c1f0b698373335e6b59579",
+          "sha256": "a5e644b494bbef48f1c16bf295fe35c7d55a8cbfc1e57bda9eff593681d7ec4c"
+        }
+      }
+    },
+    "crawl4ai": {
+      "repo": "unclecode/crawl4ai",
+      "path": "crawl4ai/html2text",
+      "adaptation": "Local guide adapted to available CourseAgent tools. Upstream scripts and external model calls are not enabled by this guide.",
+      "files": {
+        "SKILL.md": {
+          "origin": "local",
+          "original_sha256": "4aa48cace8fce83507899ed5e5c510ff120d5bc8794702222185a59089408c55",
+          "sha256": "0d683784dc4fd8c5d03cc702200fd9305f240e0cb32001a595cc4a45c96a688b"
+        }
+      }
+    },
+    "playwright": {
+      "repo": "microsoft/playwright",
+      "path": "packages/playwright-core/src/tools/skills/playwright-cli",
+      "adaptation": "Local guide adapted to available CourseAgent tools. Upstream scripts and external model calls are not enabled by this guide.",
+      "files": {
+        "SKILL.md": {
+          "origin": "local",
+          "original_sha256": "d0b07a4ff700c3033baa6316ac9b4171265432cb9ea57ede47dec1922861a413",
+          "sha256": "b5650ac61fc91f4168674fdd970aac4dadd54ad25918eb9061d324a2a088a114"
+        }
+      }
+    },
+    "cipher-history": {
+      "repo": "local/course-notes",
+      "path": "catalog/cipher-history",
+      "files": {
+        "SKILL.md": {
+          "origin": "local",
+          "sha256": "f07cb96daf809d0840e039705f9d84c276368a2e9ad0ce28cec85d1a1e9fe639"
+        }
+      }
+    },
+    "field-verification": {
+      "repo": "local/field-verification",
+      "path": "catalog/field-verification",
+      "adaptation": "Original text for checking fields in public sources.",
+      "files": {
+        "SKILL.md": {
+          "origin": "local",
+          "sha256": "2f36b417123981db3fa5d31ce1f740dd1e487ca8f606ddd969c17a048949d114"
+        }
+      }
+    }
+  }
+}

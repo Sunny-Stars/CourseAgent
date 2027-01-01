@@ -1,0 +1,3 @@
+# The lock file records raw SHA-256 digests, including line endings.
+catalog/**/*.md -text
+licenses/*.txt -text

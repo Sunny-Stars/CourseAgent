@@ -1,0 +1,1 @@
+Original local educational notes for CourseAgent. No external code or data included.
